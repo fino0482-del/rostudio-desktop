@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html, body {
+    background-color: #06061a !important;
+    color: #ffffff;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #0a0a1e;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #2a2a4a;
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #3a3a5a;
+  }
+}
+
+@layer components {
+  .gradient-bg {
+    background: radial-gradient(ellipse at 50% 0%, rgba(139, 92, 246, 0.3) 0%, rgba(88, 28, 235, 0.15) 30%, transparent 70%);
+  }
+
+  .btn-primary {
+    @apply bg-white text-black font-medium px-6 py-2.5 rounded-lg hover:bg-gray-100 transition-all duration-200 flex items-center gap-2;
+  }
+
+  .btn-primary-purple {
+    @apply bg-purple-600 text-white font-medium px-6 py-2.5 rounded-lg hover:bg-purple-700 transition-all duration-200;
+  }
+
+  .btn-outline {
+    @apply border border-gray-600 text-white font-medium px-6 py-2.5 rounded-lg hover:border-gray-400 transition-all duration-200 flex items-center gap-2;
+  }
+
+  .card-dark {
+    @apply bg-[#0f0f23] border border-[#1a1a3e] rounded-xl;
+  }
+
+  .glass-card {
+    @apply bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl;
+  }
+}
